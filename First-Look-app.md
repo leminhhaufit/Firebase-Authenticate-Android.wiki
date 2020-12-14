@@ -7,5 +7,5 @@ Welcome to the Firebase-Authenticate-Android wiki!
 _Bài tập thường kỳ android_
 **Dùng máy ảo của android studio nha!**
 ![Screenshot-544.png](https://s1.uphinh.org/2020/12/14/Screenshot-544.png)
-![](https://uphinh.org/image/u44a49)
-![](https://uphinh.org/image/u44R8h)
+![Screenshot-543.png](https://s1.uphinh.org/2020/12/14/Screenshot-543.png)
+![Screenshot-542.png](https://s1.uphinh.org/2020/12/14/Screenshot-542.png)
